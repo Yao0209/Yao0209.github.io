@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>黃郁堯｜個人網頁</title>
+  <meta name="description" content="黃郁堯的個人形象網頁：關於我、興趣與技能、作品與學習成果。">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#about">跳到主要內容</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="主要導覽">
+      <a class="brand" href="#top">黃郁堯</a>
+      <ul>
+        <li><a href="#about">關於我</a></li>
+        <li><a href="#skills">興趣與技能</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首頁主視覺 -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="hero-sub">佛光大學｜資訊應用學系｜大學三年級 <!-- 待確認：此為範例文字，請改成你的實際資料 --></p>
+        <h1 id="hero-title">黃郁堯</h1>
+        <p class="hero-line"><span>寫遊戲、做 AI 小專題，</span><span>目標是考上成功大學資工所。</span></p>
+        <p class="actions">
+          <a class="btn btn-main" href="#about">認識我</a>
+          <a class="btn btn-ghost" href="#works">查看作品</a>
+        </p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="court"></div>
+        <div class="shuttle"><i class="head"></i><i class="skirt"></i></div>
+        <div class="badge">郁</div>
+      </div>
+    </section>
+
+    <!-- 關於我 -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">關於我</h2>
+      <div class="about-body">
+        <p>我是黃郁堯，目前就讀資訊應用相關科系，喜歡把想法做成能實際操作的東西，目前做過 2D 遊戲、3D 遊戲，以及一個醫療聊天機器人的基礎專題。</p>
+        <p>平常會打羽球放鬆，也喜歡玩遊戲。接下來的目標是準備書審與考科，考上成功大學資工所。</p>
+        <!-- 想改成自己的語氣，直接修改上面兩段文字即可 -->
+      </div>
+    </section>
+
+    <!-- 興趣與技能 -->
+    <section class="section section-tint" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">興趣與技能</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>興趣 <span class="pixels" aria-hidden="true"><i></i><i></i><i></i><i></i></span></h3>
+          <ul class="chips">
+            <li>打羽球</li>
+            <li>玩遊戲</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>語言</h3>
+          <p>英文：聽、說、讀、寫</p>
+        </article>
+        <article class="card">
+          <h3>數學與程式</h3>
+          <ul class="chips">
+            <li>數學</li>
+            <li>程式設計</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 作品 -->
+    <section class="section" id="works" aria-labelledby="works-title">
+      <h2 id="works-title">作品與學習成果</h2>
+      <div class="grid grid-2">
+        <article class="card work">
+          <h3>2D 遊戲</h3>
+          <p>自己製作的 2D 遊戲作品。<!-- 待補充：遊戲類型、玩法、你負責的部分 --></p>
+          <div class="meta">
+          <p class="tools"><span>使用工具</span>待填（例如：遊戲引擎、程式語言）</p>
+          <p class="work-link"><span>作品連結</span>待填 <!-- 有網址時改成：<a href="./你的網址">查看作品</a> --></p>
+          </div>
+        </article>
+        <article class="card work">
+          <h3>3D 遊戲</h3>
+          <p>自己製作的 3D 遊戲作品。<!-- 待補充：遊戲類型、玩法、你負責的部分 --></p>
+          <div class="meta">
+          <p class="tools"><span>使用工具</span>待填（例如：遊戲引擎、程式語言）</p>
+          <p class="work-link"><span>作品連結</span>待填 <!-- 有網址時改成：<a href="./你的網址">查看作品</a> --></p>
+          </div>
+        </article>
+        <article class="card work">
+          <h3>醫療聊天機器人（基礎專題）</h3>
+          <p>以醫療為主題的聊天機器人基礎專題。<!-- 待補充：功能、資料來源、你學到什麼 --></p>
+          <div class="meta">
+          <p class="tools"><span>使用工具</span>待填（例如：使用的模型或套件）</p>
+          <p class="work-link"><span>作品連結</span>待填 <!-- 有網址時改成：<a href="./你的網址">查看作品</a> --></p>
+          </div>
+        </article>
+        <article class="card work plan">
+          <h3>學習計畫：成功大學資工所</h3>
+          <p>目標是考上成功大學資工所，目前正在準備書審資料與入學考科。</p>
+          <p class="tools"><span>準備項目</span>書審、考科</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 聯絡 -->
+    <section class="section section-tint" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">聯絡方式</h2>
+      <p>想交流或討論專題，歡迎聯絡我。</p>
+      <ul class="contact-list">
+        <li><span>Email</span>待填（請在這裡填入你願意公開的信箱）</li>
+        <li><span>社群連結</span>待填（沒有或不想公開，可以整行刪除）</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 黃郁堯｜個人網頁</p>
+  </footer>
+</body>
+</html>
